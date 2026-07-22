@@ -169,8 +169,7 @@ During this project I learned:
 GitHub:
 https://github.com/Mustafa00Salem
 
-LinkedIn:
-(Add your LinkedIn profile)
+
 
 ---
 

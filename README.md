@@ -150,18 +150,6 @@ During this project I learned:
 
 ---
 
-## 🔮 Future Improvements
-
-- User Authentication
-- Download Resume Feature
-- Blog Section
-- REST API
-- PostgreSQL
-- Deployment
-- Dark Mode
-
----
-
 ## 👨‍💻 Author
 
 **Mustafa Salem**
